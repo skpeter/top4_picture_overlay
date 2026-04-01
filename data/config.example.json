@@ -1,0 +1,18 @@
+{
+  "input_image": "C:/Users/samul/.cursor/projects/C-Users-samul-AppData-Local-Temp-1bb2b0b6-1d80-4db0-9123-e27ad46ce813/assets/c__Users_samul_AppData_Roaming_Cursor_User_workspaceStorage_1773785906387_images_WhatsApp_Image_2026-03-17_at_19.26.51-2cbf5811-afe2-4372-8766-48c1fa9b2169.png",
+  "output_image": "outputs/tournament_labeled.png",
+  "names": [
+    "Adamska",
+    "PLG SKPeter",
+    "CPS Guido",
+    "CPS Micky"
+  ],
+  "style": {
+    "font_size": 42,
+    "prefix_font_scale": 0.72,
+    "line_gap": 2,
+    "y_margin": 24,
+    "min_gap": 10,
+    "font_path": "fonts/BigNoodleTitle.ttf"
+  }
+}
